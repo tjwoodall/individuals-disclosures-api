@@ -100,6 +100,7 @@ paths:
         - User-Restricted:
             - write:self-assessment
       requestBody:
+        required: true
         content:
           application/json:
             schema:
@@ -671,6 +672,7 @@ paths:
           schema: *ref_8
           required: false
       requestBody:
+        required: true
         content:
           application/json:
             schema:
