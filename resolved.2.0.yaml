@@ -133,6 +133,7 @@ paths:
               Request:
                 value:
                   $ref: ./examples/marriageAllowance/create_marriageAllowance_request.json
+        required: true
       responses:
         "201":
           description: Success
