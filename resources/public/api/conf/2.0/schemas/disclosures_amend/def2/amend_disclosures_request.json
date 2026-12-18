@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "TY 2026-27 onwards",
+  "description": "Create and Amend Disclosures Request",
+  "type": "object",
+  "properties": {
+    "taxAvoidance": {"$ref": "../amend_disclosures_definitions.json#/definitions/taxAvoidance2627"},
+    "class2Nics": {"$ref": "../amend_disclosures_definitions.json#/definitions/class2Nics"}
+  },
+  "additionalProperties": false
+}
