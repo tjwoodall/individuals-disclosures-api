@@ -46,11 +46,9 @@ responses:
         examples:
           
           Before TY 2026-27:
-            value:
-              $ref: './examples/disclosures_retrieve/def1/retrieve_response.json'
+            externalValue: './examples/disclosures_retrieve/def1/retrieve_response.json'
           TY 2026-27 onwards:
-            value:
-              $ref: './examples/disclosures_retrieve/def2/retrieve_response.json'
+            externalValue: './examples/disclosures_retrieve/def2/retrieve_response.json'
            
 
   "400":
